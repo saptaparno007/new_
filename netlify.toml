@@ -1,0 +1,10 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/Bypass%20Garden.html"
+  status = 200
+  force = true
