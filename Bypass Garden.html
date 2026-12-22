@@ -1,0 +1,1262 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Bypass Garden Nursery</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Bypass Garden Nursery in Kalikapur, Kolkata. Explore plants, garden styling, nursery contact details and directions, with a scroll-driven 3D seed-to-bloom experience.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: { extend: { fontFamily: { display: ['"Cormorant Garamond"', 'Georgia', 'serif'], sans: ['Inter', 'system-ui', 'sans-serif'] } } }
+  };
+</script>
+<style>
+  /* Layout concept: a fixed WebGL stage where one lit, realistic plant grows with scroll (seed, roots, shoot, leaves, bloom); captions narrate the growth, then the site sections sit beside the finished plant. Light = morning sun on pale sage, dark = moonlit forest. */
+  :root {
+    --bg: #050d08;
+    --ink: #f4f7f2;
+    --muted: rgba(244, 247, 242, 0.7);
+    --accent: #6ee7b7;
+    --accent-2: #86efac;
+    --accent-ink: #04140c;
+    --gold: #fef3c7;
+    --hair: rgba(244, 247, 242, 0.14);
+    --glass-bg: rgba(255, 255, 255, 0.045);
+    --glass-bd: rgba(167, 243, 208, 0.16);
+    --glass-bd-hover: rgba(167, 243, 208, 0.45);
+    --glass-glow: rgba(110, 231, 183, 0.24);
+    --pill-bg: rgba(255, 255, 255, 0.055);
+    --pill-bd: rgba(255, 255, 255, 0.18);
+    --nav-fade: linear-gradient(rgba(5, 13, 8, 0.9), rgba(5, 13, 8, 0.35));
+    --halo: rgba(5, 13, 8, 0.8);
+    --atmos: radial-gradient(ellipse 70% 55% at 18% 0%, rgba(110, 231, 183, 0.12), rgba(110, 231, 183, 0) 70%);
+    --vig: rgba(5, 13, 8, 0.7);
+    --gl-dark: 1;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #050d08;
+      --ink: #f4f7f2;
+      --muted: rgba(244, 247, 242, 0.65);
+      --accent: #6ee7b7;
+      --accent-2: #a7f3d0;
+      --accent-ink: #04140c;
+      --gold: #fef3c7;
+      --hair: rgba(244, 247, 242, 0.14);
+      --glass-bg: rgba(255, 255, 255, 0.03);
+      --glass-bd: rgba(167, 243, 208, 0.15);
+      --glass-bd-hover: rgba(167, 243, 208, 0.45);
+      --glass-glow: rgba(110, 231, 183, 0.4);
+      --pill-bg: rgba(255, 255, 255, 0.06);
+      --pill-bd: rgba(255, 255, 255, 0.2);
+      --nav-fade: linear-gradient(rgba(5, 13, 8, 0.8), rgba(5, 13, 8, 0));
+      --halo: rgba(5, 13, 8, 0.85);
+      --atmos: radial-gradient(ellipse 70% 50% at 82% 0%, rgba(110, 231, 183, 0.13), rgba(110, 231, 183, 0) 70%);
+      --vig: rgba(5, 13, 8, 0.7);
+      --gl-dark: 1;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #050d08;
+    --ink: #f4f7f2;
+    --muted: rgba(244, 247, 242, 0.65);
+    --accent: #6ee7b7;
+    --accent-2: #a7f3d0;
+    --accent-ink: #04140c;
+    --gold: #fef3c7;
+    --hair: rgba(244, 247, 242, 0.14);
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-bd: rgba(167, 243, 208, 0.15);
+    --glass-bd-hover: rgba(167, 243, 208, 0.45);
+    --glass-glow: rgba(110, 231, 183, 0.4);
+    --pill-bg: rgba(255, 255, 255, 0.06);
+    --pill-bd: rgba(255, 255, 255, 0.2);
+    --nav-fade: linear-gradient(rgba(5, 13, 8, 0.8), rgba(5, 13, 8, 0));
+    --halo: rgba(5, 13, 8, 0.85);
+    --atmos: radial-gradient(ellipse 70% 50% at 82% 0%, rgba(110, 231, 183, 0.13), rgba(110, 231, 183, 0) 70%);
+    --vig: rgba(5, 13, 8, 0.7);
+    --gl-dark: 1;
+    color-scheme: dark;
+  }
+
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; transition: background-color .6s, color .6s; }
+  #gl { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; display: block; }
+  .vignette { position: fixed; inset: 0; z-index: 1; pointer-events: none; background: var(--atmos), radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 50%, var(--vig) 100%); }
+  .gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .wrap { width: 100%; max-width: 72rem; margin-inline: auto; }
+  .display { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 300; letter-spacing: -0.015em; text-wrap: balance; text-shadow: 0 2px 40px var(--halo); }
+  .muted { color: var(--muted); text-shadow: 0 1px 24px var(--halo); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.34em; text-transform: uppercase; color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .rv { transition: opacity 1.1s cubic-bezier(.2,.7,.2,1), transform 1.1s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0s); }
+  .rv.pre { opacity: 0; transform: translateY(28px); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 9999px; padding: 14px 28px; font-size: 13px; font-weight: 500; letter-spacing: 0.04em; transition: background .3s, border-color .3s, box-shadow .3s, transform .3s; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: var(--accent); color: var(--accent-ink); }
+  .btn-primary:hover { background: var(--accent-2); box-shadow: 0 0 36px -4px var(--glass-glow); }
+  .btn-glass { border: 1px solid var(--pill-bd); background: var(--pill-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--ink); }
+  .btn-glass:hover { border-color: var(--accent); }
+
+  .nl { font-size: 13px; color: var(--muted); transition: color .3s; }
+  .nl:hover { color: var(--ink); }
+  .pill { border-radius: 9999px; border: 1px solid var(--pill-bd); background: var(--pill-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 8px 20px; font-size: 12px; font-weight: 500; letter-spacing: 0.03em; color: var(--ink); transition: border-color .3s, background .3s; }
+  .pill:hover { border-color: var(--accent); }
+  .icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; color: var(--ink); }
+  .ic-sun { display: none; }
+  [data-mode="dark"] .ic-sun { display: block; }
+  [data-mode="dark"] .ic-moon { display: none; }
+
+  .glass-card { height: 100%; border-radius: 1rem; background: var(--glass-bg); border: 1px solid var(--glass-bd); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); transition: transform .5s, border-color .5s, box-shadow .5s; color: var(--ink); }
+  .glass-card:hover { transform: translateY(-8px); border-color: var(--glass-bd-hover); box-shadow: 0 0 48px -10px var(--glass-glow); }
+  .glass-card svg { color: var(--accent); }
+
+  .stat { padding: 28px 0; border-top: 1px solid var(--hair); }
+  .stat:nth-child(even) { border-left: 1px solid var(--hair); padding-left: 28px; }
+  .stat .num { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 400; font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1; font-variant-numeric: tabular-nums; }
+  .stat .num small { font-size: 0.55em; color: var(--gold); margin-left: 2px; }
+  .stat .lbl { margin-top: 10px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+
+  .scroll-cue { width: 1px; height: 54px; background: linear-gradient(var(--accent), transparent); transform-origin: top; animation: cue 2.4s ease-in-out infinite; }
+  @keyframes cue { 0%,100% { transform: scaleY(0.3); opacity: .4 } 50% { transform: scaleY(1); opacity: 1 } }
+
+  .cap { position: absolute; bottom: calc(11vh + env(safe-area-inset-bottom, 0px)); left: max(16px, env(safe-area-inset-left, 0px)); right: max(16px, env(safe-area-inset-right, 0px)); max-width: 26rem; opacity: 0; will-change: opacity, transform; }
+  @media (min-width: 1152px) { .cap { left: calc(50vw - 36rem); right: auto; } }
+  .cap h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 400; font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.05; margin-top: 10px; text-shadow: 0 2px 30px var(--halo); text-wrap: balance; }
+
+  #prog { position: fixed; z-index: 10; pointer-events: none; right: max(16px, env(safe-area-inset-right, 0px)); top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 16px; opacity: 0; list-style: none; margin: 0; padding: 0; }
+  #prog li { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+  #prog span { font-size: 10px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted); opacity: 0; transition: opacity .4s; }
+  #prog i { display: block; width: 14px; height: 1px; background: var(--muted); transition: width .4s, background .4s; }
+  #prog li.on span { opacity: 1; color: var(--accent); }
+  #prog li.on i { width: 30px; background: var(--accent); }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    body { transition: none; }
+    .rv { transition: none; }
+    .scroll-cue { animation: none; }
+  }
+
+  /* Responsive layout */
+  *, *::before, *::after { box-sizing: border-box; }
+  main, section, article, footer { min-width: 0; }
+  img, svg, canvas { max-width: 100%; }
+
+  @media (max-width: 767px) {
+    .gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+    header .wrap { gap: 10px; }
+    header nav { gap: 8px; }
+    header .pill { padding: 8px 12px; }
+    header .icon-btn { width: 36px; height: 36px; padding: 0; }
+
+    #hero { min-height: 100svh; padding-top: max(17vh, calc(env(safe-area-inset-top, 0px) + 88px)); padding-bottom: 104px; }
+    #hero h1 { font-size: clamp(2.55rem, 13vw, 4.6rem); line-height: 0.96; max-width: 11ch; }
+    #hero p.muted { max-width: 34rem; }
+    #hero-inner { width: 100%; }
+
+    #growth { height: 210vh !important; }
+    .cap { bottom: calc(7vh + env(safe-area-inset-bottom, 0px)); max-width: calc(100vw - 72px); }
+    .cap h2 { font-size: clamp(1.65rem, 8vw, 2.35rem); }
+    #prog { right: max(10px, env(safe-area-inset-right, 0px)); }
+    #prog span { display: none; }
+
+    #story, #collection, #services { min-height: auto; padding-top: 96px; padding-bottom: 96px; }
+    #story .wrap, #collection .wrap { width: 100%; }
+    #story .display, #collection .display { max-width: 12ch; }
+    #story p.muted, #collection p.muted { max-width: 38rem; }
+
+    #collection .max-w-lg { max-width: 38rem; }
+    #services { padding-left: 0; padding-right: 0; }
+    #services .wrap { max-width: 38rem; }
+    #services .glass-card { height: auto; }
+
+    #visit { min-height: 100svh; padding-top: 96px; }
+    #visit .display { max-width: 12ch; }
+    #visit footer { width: 100%; text-align: center; }
+  }
+
+  @media (max-width: 639px) {
+    .btn { min-height: 48px; padding: 12px 20px; }
+    #hero .rv.mt-9 { width: min(100%, 22rem); }
+    #hero .rv.mt-9 .btn,
+    #visit .rv.mt-10 .btn { width: 100%; }
+    #visit .rv.mt-10 { width: min(100%, 22rem); }
+
+    #prog { display: none; }
+    .cap { max-width: calc(100vw - 40px); }
+  }
+
+  @media (max-width: 420px) {
+    header a[aria-label="Bypass Garden home"] > span { font-size: 18px; }
+    header a.pill { font-size: 11px; white-space: nowrap; }
+    #hero { padding-top: max(15vh, calc(env(safe-area-inset-top, 0px) + 72px)); }
+    #hero h1 { font-size: clamp(2.35rem, 12.5vw, 3.25rem); }
+    #hero p.muted { font-size: 14px; }
+    #story, #collection, #services { padding-top: 72px; padding-bottom: 72px; }
+    #story .display, #collection .display, #services .display { font-size: clamp(2.25rem, 11vw, 3rem); }
+    #collection [class~="grid-cols-2"] { gap: 0; }
+    .stat { padding: 20px 8px 20px 0; }
+    .stat:nth-child(even) { padding-left: 16px; }
+    .stat .num { font-size: clamp(2.35rem, 14vw, 3.25rem); }
+    .stat .lbl { font-size: 9px; letter-spacing: 0.12em; line-height: 1.35; }
+    #services .mt-14 { margin-top: 2.25rem; }
+    .glass-card { border-radius: 0.75rem; }
+    #visit { padding-top: 72px; }
+    #visit .display { font-size: clamp(2.35rem, 12vw, 3.25rem); }
+  }
+
+  @media (max-width: 340px) {
+    header a[aria-label="Bypass Garden home"] > span { display: none; }
+    header a.pill { padding-inline: 10px; }
+    #hero h1 { font-size: 2.25rem; }
+  }
+
+  @media (orientation: landscape) and (max-height: 500px) {
+    #hero { min-height: 100svh; padding-top: calc(env(safe-area-inset-top, 0px) + 64px); padding-bottom: 48px; }
+    #hero h1 { font-size: clamp(2.2rem, 8vh, 4rem); }
+    #hero p.muted { margin-top: 12px; }
+    #hero .rv.mt-9 { margin-top: 16px; flex-direction: row; width: auto; }
+    #hero .rv.mt-9 .btn { width: auto; }
+    #hero .absolute.bottom-7 { display: none; }
+  }
+
+  :root[data-theme="light"] {
+    --bg: #eef3ea;
+    --ink: #12261a;
+    --muted: rgba(18, 38, 26, 0.68);
+    --accent: #0e7a54;
+    --accent-2: #2c8a63;
+    --accent-ink: #ffffff;
+    --gold: #9a6a12;
+    --hair: rgba(18, 38, 26, 0.16);
+    --glass-bg: rgba(255, 255, 255, 0.5);
+    --glass-bd: rgba(14, 122, 84, 0.22);
+    --glass-bd-hover: rgba(14, 122, 84, 0.5);
+    --glass-glow: rgba(14, 122, 84, 0.25);
+    --pill-bg: rgba(255, 255, 255, 0.55);
+    --pill-bd: rgba(18, 38, 26, 0.2);
+    --nav-fade: linear-gradient(rgba(238, 243, 234, 0.92), rgba(238, 243, 234, 0.35));
+    --halo: rgba(238, 243, 234, 0.9);
+    --atmos: radial-gradient(ellipse 70% 55% at 18% 0%, rgba(255, 240, 190, 0.7), rgba(255, 240, 190, 0) 70%);
+    --vig: rgba(212, 225, 206, 0.7);
+    --gl-dark: 0;
+    color-scheme: light;
+  }
+
+  html { scroll-padding-top: 90px; }
+  body { min-width: 320px; }
+  #gl { z-index: 0; }
+  .vignette { background: var(--atmos), linear-gradient(180deg, rgba(5,13,8,.03) 0%, rgba(5,13,8,.13) 48%, rgba(5,13,8,.32) 100%); }
+  .site-header { position: fixed; isolation: isolate; background: var(--nav-fade); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid var(--hair); }
+  .site-header .wrap { max-width: 80rem; }
+  .site-header nav { display: flex; align-items: center; gap: clamp(12px, 1.8vw, 28px); }
+  .site-header nav a { white-space: nowrap; }
+  .site-header nav .nav-cta { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+  .menu-toggle { display: none; }
+  .brand { color: var(--ink); }
+  .section { position: relative; isolation: isolate; }
+  .content-panel { border: 1px solid var(--glass-bd); background: color-mix(in srgb, var(--bg) 78%, transparent); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-radius: 1.5rem; box-shadow: 0 24px 90px rgba(0,0,0,.16); }
+  .section-kicker { display: inline-flex; align-items: center; gap: 10px; }
+  .section-kicker::before { content: ""; width: 28px; height: 1px; background: var(--accent); }
+  .section-title { font-size: clamp(2.5rem, 5.2vw, 5rem); line-height: .98; max-width: 13ch; }
+  .work-grid, .plant-grid { display: grid; gap: 16px; }
+  .work-grid { grid-template-columns: 1.2fr .8fr; grid-template-rows: 220px 220px; }
+  .work-card, .plant-card { position: relative; overflow: hidden; border: 1px solid var(--glass-bd); border-radius: 1.1rem; background: var(--glass-bg); }
+  .work-card:first-child { grid-row: span 2; }
+  .image-slot { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(ellipse at 50% 20%, rgba(134,239,172,.26), transparent 45%), linear-gradient(145deg, #183a2a, #0b1c13 68%, #152519); }
+  .image-slot::before, .image-slot::after { content: ""; position: absolute; width: 42%; height: 80%; left: 28%; bottom: -18%; border-radius: 100% 0 100% 0; transform: rotate(-34deg); background: linear-gradient(140deg, rgba(134,239,172,.44), rgba(34,92,56,.12)); filter: blur(.2px); }
+  .image-slot::after { left: 48%; bottom: -23%; transform: rotate(30deg) scale(.8); opacity: .72; }
+  .image-slot .slot-label { position: absolute; z-index: 1; top: 14px; left: 14px; padding: 7px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.24); background: rgba(5,13,8,.5); color: #f4f7f2; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+  .work-caption, .plant-card-content { position: absolute; z-index: 2; inset: auto 0 0; padding: 22px; background: linear-gradient(transparent, rgba(3,12,7,.94)); color: #f4f7f2; }
+  .work-caption h3, .plant-card h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 400; font-size: 1.75rem; }
+  .work-caption p, .plant-card p { color: rgba(244,247,242,.76); font-size: 12px; line-height: 1.6; }
+  .stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 0 24px; }
+  .plant-grid { grid-template-columns: repeat(4, minmax(0,1fr)); }
+  .plant-card { min-height: 370px; transition: transform .35s, border-color .35s, box-shadow .35s; }
+  .plant-card:hover { transform: translateY(-5px); border-color: var(--glass-bd-hover); box-shadow: 0 18px 50px rgba(0,0,0,.25); }
+  .plant-card:hover .image-slot { transform: scale(1.05); }
+  .plant-card .image-slot { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+  .plant-card-content { padding: 20px; }
+  .plant-card-content .btn { margin-top: 16px; padding: 10px 15px; min-height: 42px; font-size: 11px; }
+  .plant-card:nth-child(2) .image-slot { background: radial-gradient(ellipse at 60% 22%, rgba(255,214,157,.26), transparent 45%), linear-gradient(145deg,#473528,#172018 75%); }
+  .plant-card:nth-child(3) .image-slot { background: radial-gradient(ellipse at 50% 40%, rgba(232,206,165,.25), transparent 45%), linear-gradient(145deg,#4b4538,#1a2019 75%); }
+  .plant-card:nth-child(4) .image-slot { background: radial-gradient(ellipse at 60% 18%, rgba(110,231,183,.24), transparent 42%), linear-gradient(145deg,#1f4435,#101a14 75%); }
+  .service-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+  .service-card { min-height: 230px; padding: 30px; }
+  .contact-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(300px,.8fr); gap: clamp(24px,5vw,72px); align-items: start; }
+  .contact-form { display: grid; gap: 14px; }
+  .contact-form label { display: grid; gap: 7px; color: var(--muted); font-size: 12px; }
+  .contact-form input, .contact-form textarea { width: 100%; min-height: 48px; border: 1px solid var(--glass-bd); border-radius: 12px; background: rgba(0,0,0,.14); color: var(--ink); padding: 12px 14px; font: inherit; }
+  .contact-form textarea { min-height: 120px; resize: vertical; }
+  .contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .form-status { min-height: 1.5em; color: var(--accent); font-size: 13px; }
+  .map-link { display: flex; min-height: 190px; align-items: end; padding: 20px; border-radius: 1rem; border: 1px solid var(--glass-bd); background: radial-gradient(ellipse at 70% 20%, rgba(110,231,183,.2), transparent 40%), linear-gradient(135deg, rgba(30,65,45,.9), rgba(7,18,11,.96)); color: var(--ink); }
+  .site-footer { border-top: 1px solid var(--hair); background: linear-gradient(180deg, rgba(5,13,8,.72), #050d08 88%); }
+  .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
+  .site-footer a { color: var(--muted); }
+  .site-footer a:hover { color: var(--accent); }
+  .social-icon { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; transition: color .25s; }
+  .social-icon:hover { color: var(--accent); }
+  .disabled-contact { opacity: .62; cursor: not-allowed; }
+
+  @media (min-width: 768px) {
+    #growth { height: 210vh !important; }
+    #about, #plants, #services, #contact { scroll-margin-top: 90px; }
+  }
+  @media (max-width: 767px) {
+    .menu-toggle { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid var(--pill-bd); border-radius: 50%; background: var(--pill-bg); color: var(--ink); }
+    .site-header > .wrap { position: relative; }
+    .site-header nav { display: none; position: absolute; top: calc(100% + 10px); left: 16px; right: 16px; padding: 18px; border: 1px solid var(--glass-bd); border-radius: 18px; background: color-mix(in srgb, var(--bg) 94%, transparent); box-shadow: 0 20px 60px rgba(0,0,0,.35); align-items: stretch; flex-direction: column; gap: 8px; }
+    .site-header.nav-open nav { display: flex; }
+    .site-header nav a { display: block !important; padding: 12px 10px; }
+    .site-header nav .icon-btn { position: absolute; top: 12px; right: 12px; }
+    .site-header nav .nav-cta { width: 100%; text-align: center; margin-top: 8px; }
+    .work-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 190px 190px; }
+    .work-card:first-child { grid-row: auto; grid-column: span 2; }
+    .plant-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .plant-card { min-height: 340px; }
+    .service-grid { grid-template-columns: 1fr; }
+    .service-card { min-height: 0; }
+    .stat-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .footer-brand { grid-column: 1 / -1; }
+    #about, #plants, #services, #contact { padding-top: 84px; padding-bottom: 84px; }
+  }
+  @media (max-width: 420px) {
+    .work-grid { grid-template-columns: 1fr; grid-template-rows: repeat(3,190px); }
+    .work-card:first-child { grid-column: auto; }
+    .plant-grid { grid-template-columns: 1fr; }
+    .plant-card { min-height: 320px; }
+    .stat-grid { gap: 0 12px; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-brand { grid-column: auto; }
+    .section-title { font-size: clamp(2.35rem, 11vw, 3.1rem); }
+  }
+</style>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<!-- Navbar -->
+<header class="site-header fixed inset-x-0 top-0 z-30 pointer-events-none gutter" style="padding-top: calc(env(safe-area-inset-top, 0px) + 12px); padding-bottom: 12px;">
+  <div class="wrap flex items-center justify-between">
+    <a href="#hero" class="brand pointer-events-auto flex items-center gap-2.5" aria-label="Bypass Garden home">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-14 14-14 0 9-5 14-14 14z"/><path d="M5 19c3-4 6-7 10-9"/></svg>
+      <span class="font-display text-[22px] font-medium tracking-tight">Bypass Garden Nursery</span>
+    </a>
+    <button id="menuToggle" class="menu-toggle pointer-events-auto" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="site-nav" class="pointer-events-auto" aria-label="Main navigation">
+      <a href="#hero" class="nl">Home</a>
+      <a href="#plants" class="nl">Plants</a>
+      <a href="#services" class="nl">Services</a>
+      <a href="#about" class="nl">About</a>
+      <a href="#contact" class="nl">Contact</a>
+      <a id="nav-wa" href="#contact-form" class="pill nav-cta">WhatsApp</a>
+      <button id="themeBtn" type="button" class="pill icon-btn pointer-events-auto" aria-label="Switch between light and dark mode">
+        <svg class="ic-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+        <svg class="ic-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- Growth captions + stage indicator -->
+<div id="caps" class="fixed inset-0 z-10 pointer-events-none" aria-hidden="true">
+  <div class="cap" data-a="0.18" data-b="0.76"><p class="eyebrow">Seed</p><h2>Every garden begins with a small beginning.</h2></div>
+  <div class="cap" data-a="0.78" data-b="1.34"><p class="eyebrow">Roots</p><h2>Rooted in Kolkata. Grown to thrive here.</h2></div>
+  <div class="cap" data-a="1.36" data-b="1.84"><p class="eyebrow">Shoot</p><h2>Then the stem finds the light.</h2></div>
+  <div class="cap" data-a="1.86" data-b="2.34"><p class="eyebrow">Leaves</p><h2>Leaves open, one by one.</h2></div>
+  <div class="cap" data-a="2.36" data-b="2.98"><p class="eyebrow">Bloom</p><h2>Ready to grow into your space.</h2></div>
+</div>
+<ol id="prog" aria-hidden="true">
+  <li><span>Seed</span><i></i></li>
+  <li><span>Roots</span><i></i></li>
+  <li><span>Shoot</span><i></i></li>
+  <li><span>Leaves</span><i></i></li>
+  <li><span>Bloom</span><i></i></li>
+</ol>
+
+<main class="relative z-10 pointer-events-none gutter">
+  <section id="hero" class="section min-h-screen flex flex-col items-center justify-center text-center pt-[18vh] pb-24 relative">
+    <div id="hero-inner" class="wrap flex flex-col items-center">
+      <p class="eyebrow rv" style="--d:.05s">KALIKAPUR &bull; KOLKATA</p>
+      <h1 class="display rv mt-6 text-[clamp(2.9rem,8.6vw,7.8rem)] leading-[0.94] max-w-5xl" style="--d:.18s">Nature curated for <em class="italic" style="font-weight:300;color:var(--accent)">timeless</em> spaces.</h1>
+      <p class="muted rv mt-7 max-w-2xl text-[15px] sm:text-[17px] leading-relaxed" style="--d:.32s">Rare indoor foliage, seasonal flowering ornamentals, ceramic planters, and complete balcony &amp; terrace landscaping in Kolkata.</p>
+      <div class="rv mt-9 flex flex-col sm:flex-row items-center gap-3.5" style="--d:.46s">
+        <a href="#plants" class="btn btn-primary pointer-events-auto">Explore Plants</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=18%2F2+Kalikapur%2C+Singhabari%2C+Kolkata+-+700099%2C+West+Bengal" target="_blank" rel="noopener noreferrer" class="btn btn-glass pointer-events-auto">Get Directions</a>
+      </div>
+    </div>
+    <div class="absolute bottom-7 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 rv" style="--d:.8s" aria-hidden="true"><span class="muted text-[10px] tracking-[0.34em] uppercase">Scroll to grow</span><span class="scroll-cue"></span></div>
+  </section>
+  <section id="growth" aria-hidden="true" style="height:210vh;"></section>
+
+  <section id="about" class="section py-28">
+    <div class="wrap">
+      <div id="story" class="grid md:grid-cols-2 gap-10 md:gap-16 items-end mb-16">
+        <div>
+          <p class="eyebrow section-kicker rv">Our Story</p>
+          <h2 class="display section-title rv mt-6" style="--d:.1s">Rooted in Kolkata. Grown for your home.</h2>
+        </div>
+        <p class="muted rv text-[15px] sm:text-[17px] leading-[1.8]" style="--d:.2s">Bypass Garden Nursery brings together rare indoor foliage, seasonal flowering plants and thoughtful outdoor design. Each plant is acclimatized to Kolkata's heat, humidity and monsoon light, then matched to the way you live.</p>
+      </div>
+      <div class="work-grid" aria-label="Work showcase image slots">
+        <article class="work-card rv">
+          <div class="image-slot"><span class="slot-label">Nursery photo slot</span></div>
+          <div class="work-caption"><h3>Balcony transformations</h3><p>Compact city balconies, reimagined as living retreats.</p></div>
+        </article>
+        <article class="work-card rv" style="--d:.12s">
+          <div class="image-slot"><span class="slot-label">Nursery photo slot</span></div>
+          <div class="work-caption"><h3>Terrace gardens</h3><p>Green, comfortable spaces made for Kolkata living.</p></div>
+        </article>
+        <article class="work-card rv" style="--d:.2s">
+          <div class="image-slot"><span class="slot-label">Nursery photo slot</span></div>
+          <div class="work-caption"><h3>Curated indoor corners</h3><p>Foliage and planters styled to feel at home.</p></div>
+        </article>
+      </div>
+      <div class="stat-grid mt-16 rv" style="--d:.1s" aria-label="Bypass Garden at a glance">
+        <div class="stat"><div class="num" data-to="200" data-suffix="+">200<small>+</small></div><div class="lbl">Plant Varieties</div></div>
+        <div class="stat"><div class="num" data-to="100" data-suffix="%">100<small>%</small></div><div class="lbl">Climate-Acclimatized</div></div>
+        <div class="stat"><div class="num" data-to="500" data-suffix="+">500<small>+</small></div><div class="lbl">Gardens Styled</div></div>
+        <div class="stat"><div class="num" data-to="4.8" data-dec="1" data-suffix="★">4.8<small>★</small></div><div class="lbl">Local Rating</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="plants" class="section py-28">
+    <div class="wrap">
+      <p class="eyebrow section-kicker rv">The Collection</p>
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mt-5">
+        <h2 class="display section-title rv" style="--d:.1s">A little more life, in every corner.</h2>
+        <p class="muted rv max-w-md leading-relaxed" style="--d:.18s">Find the right plant, planter or complete green makeover for your space.</p>
+      </div>
+      <div class="plant-grid mt-12">
+        <article class="plant-card rv">
+          <div class="image-slot" role="img" aria-label="Decorative foliage image placeholder"><span class="slot-label">Add nursery photo</span></div>
+          <div class="plant-card-content"><h3>Indoor Foliage</h3><p>Monstera, Areca Palm, Peace Lily and Snake Plants selected for your light and lifestyle.</p><a href="#contact-form" class="btn btn-glass pointer-events-auto wa-inquiry" data-inquiry="Indoor Foliage">Enquire on WhatsApp</a></div>
+        </article>
+        <article class="plant-card rv" style="--d:.08s">
+          <div class="image-slot" role="img" aria-label="Seasonal flowering plants image placeholder"><span class="slot-label">Add nursery photo</span></div>
+          <div class="plant-card-content"><h3>Flowering Ornamentals</h3><p>Seasonal blooms and tropical color for bright, joyful outdoor spaces.</p><a href="#contact-form" class="btn btn-glass pointer-events-auto wa-inquiry" data-inquiry="Flowering Ornamentals">Enquire on WhatsApp</a></div>
+        </article>
+        <article class="plant-card rv" style="--d:.16s">
+          <div class="image-slot" role="img" aria-label="Ceramic and terracotta planters image placeholder"><span class="slot-label">Add nursery photo</span></div>
+          <div class="plant-card-content"><h3>Ceramic &amp; Terracotta</h3><p>Hand-picked minimal planters to complement the plant and your home.</p><a href="#contact-form" class="btn btn-glass pointer-events-auto wa-inquiry" data-inquiry="Ceramic and Terracotta Planters">Enquire on WhatsApp</a></div>
+        </article>
+        <article class="plant-card rv" style="--d:.24s">
+          <div class="image-slot" role="img" aria-label="Balcony and terrace garden image placeholder"><span class="slot-label">Add nursery photo</span></div>
+          <div class="plant-card-content"><h3>Balcony &amp; Terrace</h3><p>Complete green makeovers with planting, layout and styling.</p><a href="#contact-form" class="btn btn-glass pointer-events-auto wa-inquiry" data-inquiry="Balcony and Terrace Setups">Enquire on WhatsApp</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section py-28">
+    <div class="wrap">
+      <p class="eyebrow section-kicker rv">Thoughtful by nature</p>
+      <h2 class="display section-title rv mt-6" style="--d:.1s">Landscapes you can live inside.</h2>
+      <div class="service-grid mt-12">
+        <article class="glass-card service-card rv pointer-events-auto"><span class="eyebrow">01 / Design</span><h3 class="font-display text-[28px] font-medium mt-6 leading-tight">Custom Balcony Styling</h3><p class="mt-3 leading-relaxed" style="color:var(--muted)">A considered planting plan and layout that makes every square foot work harder.</p></article>
+        <article class="glass-card service-card rv pointer-events-auto" style="--d:.12s"><span class="eyebrow">02 / Care</span><h3 class="font-display text-[28px] font-medium mt-6 leading-tight">Organic Soil &amp; Plant Care Mixes</h3><p class="mt-3 leading-relaxed" style="color:var(--muted)">Thoughtful soil blends and practical care guidance for healthy roots and lasting growth.</p></article>
+        <article class="glass-card service-card rv pointer-events-auto" style="--d:.24s"><span class="eyebrow">03 / Delivery</span><h3 class="font-display text-[28px] font-medium mt-6 leading-tight">Doorstep Kolkata Delivery</h3><p class="mt-3 leading-relaxed" style="color:var(--muted)">Bring your chosen plants and planters home with delivery across Kolkata.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section py-28">
+    <div class="wrap">
+      <div class="content-panel p-6 sm:p-10 md:p-14 mb-10 text-center">
+        <p class="eyebrow section-kicker rv">Visit Bypass Garden Nursery</p>
+        <h2 class="display rv mt-6 mx-auto text-[clamp(2.8rem,7vw,6.4rem)] leading-[0.97] max-w-4xl" style="--d:.1s">Everything grows better when you start fresh.</h2>
+        <p class="muted rv mt-6 text-[15px] sm:text-[17px]" style="--d:.18s">18/2 Kalikapur, Singhabari, Kolkata - 700099, West Bengal</p>
+        <p class="muted rv mt-2 text-sm" style="--d:.2s">Open daily &middot; 8:00 AM &ndash; 7:00 PM</p>
+        <div class="rv mt-8 flex flex-wrap items-center justify-center gap-3" style="--d:.25s">
+          <a id="wa" href="#contact-form" class="btn btn-primary pointer-events-auto contact-action">WhatsApp Us</a>
+          <a id="call" href="#contact-form" class="btn btn-glass pointer-events-auto contact-action">Call +91 84820 10939</a>
+          <a id="call-secondary" href="#contact-form" class="btn btn-glass pointer-events-auto contact-action">Call +91 84204 48384</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=18%2F2+Kalikapur%2C+Singhabari%2C+Kolkata+-+700099%2C+West+Bengal" target="_blank" rel="noopener noreferrer" class="btn btn-glass pointer-events-auto">Google Maps</a>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <div class="rv">
+          <p class="eyebrow section-kicker">Enquire with us</p>
+          <h3 class="display mt-5 text-4xl">Tell us what you want to grow.</h3>
+          <p class="muted mt-4 leading-relaxed">Share a little about your space or the plants you have in mind. We'll get back to you.</p>
+          <a class="map-link mt-7 pointer-events-auto" href="https://www.google.com/maps/search/?api=1&amp;query=18%2F2+Kalikapur%2C+Singhabari%2C+Kolkata+-+700099%2C+West+Bengal" target="_blank" rel="noopener noreferrer"><span><strong>Bypass Garden Nursery</strong><br>18/2 Kalikapur, Singhabari, Kolkata - 700099, West Bengal<br><span style="color:var(--accent)">Open directions in Google Maps &rarr;</span></span></a>
+          <div class="flex flex-wrap gap-x-6 gap-y-2 mt-5 text-sm">
+            <a href="tel:+918482010939" class="pointer-events-auto nl">+91 84820 10939</a>
+            <a href="tel:+918420448384" class="pointer-events-auto nl">+91 84204 48384</a>
+          </div>
+          <div class="flex flex-wrap gap-5 mt-5">
+            <a id="contact-instagram" href="https://instagram.com/YOUR_INSTAGRAM_HANDLE" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon pointer-events-auto">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r=".8" fill="currentColor"/></svg><span>Instagram</span>
+            </a>
+            <a id="contact-facebook" href="https://facebook.com/YOUR_FACEBOOK_PAGE" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon pointer-events-auto">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.2V13H10v8h3.4z"/></svg><span>Facebook</span>
+            </a>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form content-panel p-6 sm:p-8 pointer-events-auto" novalidate>
+          <input type="hidden" name="access_key" value="">
+          <input type="hidden" name="subject" value="Bypass Garden website enquiry">
+          <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
+          <label for="form-name">Name<input id="form-name" name="name" type="text" autocomplete="name" required></label>
+          <label for="form-contact">Phone / Email<input id="form-contact" name="email" type="text" autocomplete="email" required></label>
+          <label for="form-message">Message<textarea id="form-message" name="message" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Send Enquiry</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer relative z-10 gutter py-10">
+  <div class="wrap footer-grid">
+    <div class="footer-brand"><a href="#hero" class="brand flex items-center gap-2.5 pointer-events-auto"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-14 14-14 0 9-5 14-14 14z"/><path d="M5 19c3-4 6-7 10-9"/></svg><span class="font-display text-[22px]">Bypass Garden Nursery</span></a><p class="muted mt-4 max-w-sm leading-relaxed">Plants and garden styling for Kolkata homes.</p><p class="muted mt-4 text-sm">18/2 Kalikapur, Singhabari,<br>Kolkata - 700099, West Bengal</p><p class="muted mt-2 text-sm">Open daily &middot; 8:00 AM &ndash; 7:00 PM</p></div>
+    <div><p class="eyebrow mb-4">Explore</p><div class="flex flex-col gap-3"><a href="#plants" class="pointer-events-auto">Plants</a><a href="#services" class="pointer-events-auto">Services</a><a href="#about" class="pointer-events-auto">About</a><a href="#contact" class="pointer-events-auto">Contact</a></div></div>
+    <div><p class="eyebrow mb-4">Connect</p><div class="flex flex-col gap-3"><a id="footer-instagram" href="https://instagram.com/YOUR_INSTAGRAM_HANDLE" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon pointer-events-auto"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r=".8" fill="currentColor"/></svg><span>Instagram</span></a><a id="footer-facebook" href="https://facebook.com/YOUR_FACEBOOK_PAGE" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon pointer-events-auto"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.2V13H10v8h3.4z"/></svg><span>Facebook</span></a><a id="footer-wa" href="#contact-form" class="pointer-events-auto contact-action">WhatsApp Us</a><a id="footer-call" href="#contact-form" class="pointer-events-auto contact-action">+91 84820 10939</a><a href="tel:+918420448384" class="pointer-events-auto">+91 84204 48384</a></div></div>
+  </div>
+  <div class="wrap mt-10 pt-5 border-t flex flex-col sm:flex-row justify-between gap-3 text-xs muted" style="border-color:var(--hair)"><span>&copy; 2026 Bypass Garden Nursery</span><span>Bypass Garden Nursery &bull; Kolkata</span></div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+
+  /* Add the nursery's verified contact details before publishing. */
+  var CONTACT = {
+    phone: '918482010939',
+    secondaryPhone: '918420448384',
+    whatsappUrl: 'https://wa.me/918482010939',
+    web3formsAccessKey: '',
+    instagramUrl: 'https://instagram.com/YOUR_INSTAGRAM_HANDLE',
+    facebookUrl: 'https://facebook.com/YOUR_FACEBOOK_PAGE'
+  };
+  var phone = CONTACT.phone.replace(/\D/g, '');
+  var form = document.getElementById('contact-form');
+  var formStatus = document.getElementById('form-status');
+  form.elements.access_key.value = CONTACT.web3formsAccessKey;
+  var setupNeeded = [];
+  if (!phone) setupNeeded.push('phone number');
+  if (!CONTACT.web3formsAccessKey) setupNeeded.push('Web3Forms access key');
+  if (!CONTACT.instagramUrl) setupNeeded.push('Instagram URL');
+  if (!CONTACT.facebookUrl) setupNeeded.push('Facebook URL');
+  if (setupNeeded.length) formStatus.textContent = 'Before publishing, add the nursery ' + setupNeeded.join(', ') + ' in the CONTACT configuration.';
+
+  function reportSetup(message) {
+    formStatus.textContent = message;
+    document.getElementById('contact-form').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+  }
+
+  function configureContactLink(id, kind) {
+    var link = document.getElementById(id);
+    if (!link) return;
+    if (phone) {
+      link.href = kind === 'phone' ? 'tel:+' + phone : CONTACT.whatsappUrl;
+      if (kind === 'whatsapp') link.target = '_blank';
+      return;
+    }
+    link.classList.add('disabled-contact');
+    link.setAttribute('aria-disabled', 'true');
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      reportSetup('Phone and WhatsApp actions are ready once the nursery phone number is added to CONTACT.phone.');
+    });
+  }
+
+  ['wa', 'nav-wa', 'footer-wa'].forEach(function (id) { configureContactLink(id, 'whatsapp'); });
+  ['call', 'footer-call'].forEach(function (id) { configureContactLink(id, 'phone'); });
+  var secondaryCall = document.getElementById('call-secondary');
+  secondaryCall.href = CONTACT.secondaryPhone ? 'tel:+' + CONTACT.secondaryPhone.replace(/\D/g, '') : '#contact-form';
+  if (!CONTACT.secondaryPhone) secondaryCall.classList.add('disabled-contact');
+
+  document.querySelectorAll('.wa-inquiry').forEach(function (link) {
+    var inquiry = link.dataset.inquiry || 'a plant enquiry';
+    if (phone) {
+      link.href = CONTACT.whatsappUrl + '?text=' + encodeURIComponent('Hello Bypass Garden Nursery, I would like to enquire about ' + inquiry + '.');
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    } else {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        form.elements.message.value = 'I would like to enquire about ' + inquiry + '.';
+        reportSetup('This enquiry is ready in the form. Add the nursery phone number to CONTACT.phone to enable WhatsApp.');
+      });
+    }
+  });
+
+  function configureSocialLink(id, url) {
+    var link = document.getElementById(id);
+    if (!link) return;
+    if (url) {
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    } else {
+      link.classList.add('disabled-contact');
+      link.setAttribute('aria-disabled', 'true');
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        reportSetup('Add the official social profile URL to the CONTACT configuration before publishing.');
+      });
+    }
+  }
+  configureSocialLink('footer-instagram', CONTACT.instagramUrl);
+  configureSocialLink('footer-facebook', CONTACT.facebookUrl);
+
+  form.addEventListener('submit', async function (event) {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    if (!CONTACT.web3formsAccessKey) {
+      formStatus.textContent = 'Enquiry form setup required: add the Web3Forms access key to CONTACT.web3formsAccessKey before publishing.';
+      return;
+    }
+    var submitButton = form.querySelector('button[type="submit"]');
+    submitButton.disabled = true;
+    formStatus.textContent = 'Sending your enquiry…';
+    try {
+      var response = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(form) });
+      var result = await response.json();
+      if (!response.ok || !result.success) {
+        formStatus.textContent = result.message || 'Your enquiry could not be sent. Please try again.';
+        return;
+      }
+      formStatus.textContent = 'Thank you — your enquiry has been sent.';
+      form.reset();
+      form.elements.access_key.value = CONTACT.web3formsAccessKey;
+    } catch (error) {
+      formStatus.textContent = 'Could not connect to the enquiry service. Check your connection and try again.';
+    } finally {
+      submitButton.disabled = false;
+    }
+  });
+
+  var header = document.querySelector('.site-header');
+  var menuToggle = document.getElementById('menuToggle');
+  menuToggle.addEventListener('click', function () {
+    var open = header.classList.toggle('nav-open');
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+  });
+  document.querySelectorAll('#site-nav a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      header.classList.remove('nav-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation menu');
+    });
+  });
+
+  /* ---------- Theme: the page tokens decide, WebGL follows ---------- */
+  try { var saved = localStorage.getItem('bypass-garden-theme'); if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved); } catch (e) {}
+  function readDark() { return getComputedStyle(root).getPropertyValue('--gl-dark').trim() === '1' ? 1 : 0; }
+  var themeTarget = readDark(), themeNow = themeTarget;
+  function syncTheme() { themeTarget = readDark(); root.setAttribute('data-mode', themeTarget ? 'dark' : 'light'); }
+  syncTheme();
+  try {
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    if (mq.addEventListener) mq.addEventListener('change', syncTheme); else if (mq.addListener) mq.addListener(syncTheme);
+  } catch (e) {}
+  new MutationObserver(syncTheme).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+  document.getElementById('themeBtn').addEventListener('click', function () {
+    var next = themeTarget ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('bypass-garden-theme', next); } catch (e) {}
+    syncTheme();
+  });
+
+  /* ---------- Reveal + count-up ---------- */
+  var rv = Array.prototype.slice.call(document.querySelectorAll('.rv'));
+  var nums = Array.prototype.slice.call(document.querySelectorAll('.num'));
+  if (!reduce && 'IntersectionObserver' in window) {
+    rv.forEach(function (el) { el.classList.add('pre'); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('pre'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    rv.forEach(function (el) { io.observe(el); });
+
+    var countIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        countIO.unobserve(e.target);
+        var el = e.target, to = parseFloat(el.dataset.to), dec = parseInt(el.dataset.dec || '0', 10), suf = el.dataset.suffix || '';
+        var t0 = performance.now(), dur = 1500;
+        (function tick(now) {
+          var p = Math.min((now - t0) / dur, 1), k = 1 - Math.pow(1 - p, 3);
+          el.innerHTML = (to * k).toFixed(dec) + '<small>' + suf + '</small>';
+          if (p < 1) requestAnimationFrame(tick);
+        })(t0);
+      });
+    }, { threshold: 0.6 });
+    nums.forEach(function (el) {
+      if (el.getBoundingClientRect().top > window.innerHeight) {
+        el.innerHTML = (0).toFixed(parseInt(el.dataset.dec || '0', 10)) + '<small>' + (el.dataset.suffix || '') + '</small>';
+      }
+      countIO.observe(el);
+    });
+  }
+
+  /* ---------- helpers ---------- */
+  var TAU = Math.PI * 2;
+  function clamp(x, a, b) { return Math.min(Math.max(x, a), b); }
+  function seg(x, a, b) { return clamp((x - a) / (b - a), 0, 1); }
+  function sstep(t) { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); }
+  function lerp(a, b, t) { return a + (b - a) * t; }
+  function v3(x, y, z) { return new THREE.Vector3(x, y, z); }
+  function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  var rng = mulberry(4417);
+  function rr(a, b) { return a + (b - a) * rng(); }
+
+  var caps = Array.prototype.slice.call(document.querySelectorAll('.cap'));
+  var prog = document.getElementById('prog');
+  var progItems = Array.prototype.slice.call(prog.querySelectorAll('li'));
+  var heroInner = document.getElementById('hero-inner');
+
+  /* ---------- WebGL stage ---------- */
+  var canvas = document.getElementById('gl');
+  var renderer = null;
+  if (typeof THREE !== 'undefined') {
+    try { renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: false, powerPreference: 'high-performance' }); } catch (err) { renderer = null; }
+  }
+
+  var U = {
+    uTime: { value: 0 }, uRoot: { value: 0 }, uStem: { value: 0 }, uLeaf: { value: 0 }, uBloom: { value: 0 },
+    uDim: { value: 1 }, uImpact: { value: 0 }, uTheme: { value: themeNow },
+    uLDir: { value: v3(-0.45, 0.75, 0.5) }, uLCol: { value: v3(0.8, 0.72, 0.55) }, uAmb: { value: v3(0.4, 0.5, 0.45) },
+    uRimC: { value: v3(0.03, 0.05, 0.03) }, uCam: { value: v3(0, 2, 9.5) }
+  };
+  var scene, camera, plant, seed, seedHalo, seedMat, bgGlow, bloomGlows = [], soil;
+  var cLight = new THREE.Color(0xeef3ea), cDark = new THREE.Color(0x050d08), cTmp = new THREE.Color();
+
+  var SWAY = [
+    'vec3 sway(vec3 p){',
+    '  float h = max(p.y, 0.0);',
+    '  float w = h * h * 0.006;',
+    '  p.x += sin(uTime * 0.7 + p.y * 0.5) * w;',
+    '  p.z += sin(uTime * 0.6 + p.y * 0.4 + 1.0) * w * 0.6;',
+    '  return p;',
+    '}'
+  ].join('\n');
+
+  var LIGHT = [
+    'uniform vec3 uLDir, uLCol, uAmb, uRimC, uCam;',
+    'float hash21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }',
+    'float vnoise(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);',
+    '  return mix(mix(hash21(i), hash21(i + vec2(1., 0.)), f.x), mix(hash21(i + vec2(0., 1.)), hash21(i + vec2(1., 1.)), f.x), f.y); }',
+    'vec3 lit(vec3 alb, vec3 N, vec3 P, float spec, float trans){',
+    '  vec3 V = normalize(uCam - P);',
+    '  vec3 Nf = faceforward(N, -V, N);',
+    '  float ndl = dot(Nf, uLDir);',
+    '  float diff = clamp((ndl + 0.3) / 1.3, 0., 1.);',
+    '  vec3 c = alb * (uAmb + uLCol * diff);',
+    '  c += alb * vec3(0.9, 1.0, 0.45) * uLCol * clamp(-ndl, 0., 1.) * trans;',
+    '  vec3 H = normalize(uLDir + V);',
+    '  c += uLCol * pow(clamp(dot(Nf, H), 0., 1.), 40.) * spec * step(0., ndl);',
+    '  c += uRimC * pow(1. - clamp(dot(Nf, V), 0., 1.), 3.);',
+    '  return c;',
+    '}'
+  ].join('\n');
+
+  var seedY0 = 6.1;
+  var K = [[0, 2.8, 9.5], [0.8, 1.0, 9.5], [1.55, -2.8, 9.5], [2.25, 2.0, 11], [3.05, 2.6, 12.5]];
+  function camAt(x) {
+    if (x <= K[0][0]) return [K[0][1], K[0][2]];
+    for (var i = 1; i < K.length; i++) {
+      if (x <= K[i][0]) {
+        var a = K[i - 1], b = K[i], t = sstep((x - a[0]) / (b[0] - a[0]));
+        return [a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+      }
+    }
+    var l = K[K.length - 1]; return [l[1], l[2]];
+  }
+
+  if (renderer) {
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setClearColor(themeNow ? cDark : cLight, 1);
+    scene = new THREE.Scene();
+    camera = new THREE.PerspectiveCamera(55, 1, 0.1, 100);
+    camera.position.set(0, 2.8, 9.5);
+    plant = new THREE.Group();
+    scene.add(plant);
+
+    /* ----- tube geometry: roots (group 0) and stems (group 1) ----- */
+    var T = { pos: [], nor: [], ctr: [], info: [], idx: [] };
+    function addTube(pts, r0, r1, radial, start, dur, group) {
+      dur = Math.max(0.05, Math.min(dur, 1 - start));
+      var curve = new THREE.CatmullRomCurve3(pts, false, 'catmullrom', 0.5);
+      var segs = Math.max(14, Math.round(curve.getLength() * 8));
+      var fr = curve.computeFrenetFrames(segs, false);
+      var base = T.pos.length / 3, i, j;
+      for (i = 0; i <= segs; i++) {
+        var t = i / segs, P = curve.getPointAt(t), N = fr.normals[i], B = fr.binormals[i];
+        var rad = r0 + (r1 - r0) * Math.pow(t, 0.75);
+        for (j = 0; j < radial; j++) {
+          var a = j / radial * TAU, c = Math.cos(a), s = Math.sin(a);
+          var nx = N.x * c + B.x * s, ny = N.y * c + B.y * s, nz = N.z * c + B.z * s;
+          T.pos.push(P.x + nx * rad, P.y + ny * rad, P.z + nz * rad);
+          T.nor.push(nx, ny, nz);
+          T.ctr.push(P.x, P.y, P.z);
+          T.info.push(t, start, dur, group);
+        }
+      }
+      for (i = 0; i < segs; i++) for (j = 0; j < radial; j++) {
+        var a0 = base + i * radial + j, b0 = base + i * radial + (j + 1) % radial;
+        var c0 = base + (i + 1) * radial + j, d0 = base + (i + 1) * radial + (j + 1) % radial;
+        T.idx.push(a0, b0, c0, b0, d0, c0);
+      }
+      return curve;
+    }
+
+    /* roots: taproot, laterals, and fine rootlets that bend down */
+    var rootMain = addTube([v3(0, -0.05, 0), v3(0.12, -1.4, 0.08), v3(-0.18, -2.9, -0.05), v3(0.1, -4.4, 0.06), v3(-0.05, -5.9, 0)], 0.075, 0.008, 7, 0, 0.6, 0);
+    function lateral(origin, side, len, start, dur, r0, depth) {
+      var p = origin.clone(), steps = 5, step = len / steps, pts = [p.clone()];
+      var dir = v3(side * rr(0.8, 1.1), -0.3, rr(-0.3, 0.3)).normalize();
+      for (var k = 0; k < steps; k++) {
+        dir.x += rr(-0.1, 0.1); dir.y -= 0.14; dir.z += rr(-0.1, 0.1); dir.normalize();
+        p.addScaledVector(dir, step); pts.push(p.clone());
+      }
+      addTube(pts, r0, 0.005, 5, start, dur, 0);
+      if (depth < 2) {
+        for (var q = 2; q <= 3; q++) {
+          var s2 = Math.min(0.94, start + (q / steps) * dur + 0.02);
+          lateral(pts[q], rng() < 0.5 ? -1 : 1, len * 0.5, s2, 0.28, Math.max(r0 * 0.45, 0.006), depth + 1);
+        }
+      }
+    }
+    for (var ri = 0; ri < 10; ri++) {
+      var rt = 0.1 + ri * 0.085, rp = rootMain.getPointAt(rt);
+      lateral(rp, ri % 2 ? 1 : -1, rr(1.4, 2.7) * (1.15 - rt * 0.55), rt * 0.6 + 0.02, 0.42, 0.03, 0);
+    }
+
+    /* stem and two side shoots */
+    var stemC = addTube([v3(0, -0.05, 0), v3(0.15, 1.6, 0.1), v3(-0.2, 3.4, 0), v3(0.12, 5.4, 0.05), v3(0, 7, 0)], 0.07, 0.02, 8, 0, 0.7, 1);
+    function shoot(t, sg, start) {
+      var P = stemC.getPointAt(t);
+      return addTube([P.clone(), P.clone().add(v3(0.7 * sg, 0.8, 0.1 * sg)), P.clone().add(v3(1.5 * sg, 1.7, 0.2)), P.clone().add(v3(2.0 * sg, 2.8, 0.1))], 0.04, 0.012, 6, start, 0.45, 1);
+    }
+    var shootR = shoot(0.45, 1, 0.33), shootL = shoot(0.62, -1, 0.43);
+
+    var tubeGeo = new THREE.BufferGeometry();
+    tubeGeo.setAttribute('position', new THREE.Float32BufferAttribute(T.pos, 3));
+    tubeGeo.setAttribute('normal', new THREE.Float32BufferAttribute(T.nor, 3));
+    tubeGeo.setAttribute('aCtr', new THREE.Float32BufferAttribute(T.ctr, 3));
+    tubeGeo.setAttribute('aInfo', new THREE.Float32BufferAttribute(T.info, 4));
+    tubeGeo.setIndex(T.idx);
+    var tubeMat = new THREE.ShaderMaterial({
+      uniforms: U, transparent: true, depthWrite: true, depthTest: true, side: THREE.DoubleSide,
+      vertexShader: [
+        'uniform float uTime, uRoot, uStem;',
+        'attribute vec3 aCtr; attribute vec4 aInfo;',
+        'varying float vFront, vG; varying vec3 vN, vP;',
+        SWAY,
+        'void main(){',
+        '  float g = aInfo.w < 0.5 ? uRoot : uStem;',
+        '  float local = clamp((g - aInfo.y) / aInfo.z, 0., 1.);',
+        '  float vis = clamp((local * 1.03 - aInfo.x) / 0.03, 0., 1.);',
+        '  vec3 p = aCtr + (position - aCtr) * vis;',
+        '  float fg = 1. - clamp((local * 1.03 - aInfo.x) / 0.16, 0., 1.);',
+        '  fg *= 1. - smoothstep(0.92, 1., local);',
+        '  if (aInfo.w > 0.5) p = sway(p);',
+        '  vFront = fg * step(0.001, vis); vG = aInfo.w;',
+        '  vP = (modelMatrix * vec4(p, 1.)).xyz; vN = normalize(mat3(modelMatrix) * normal);',
+        '  gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.);',
+        '}'
+      ].join('\n'),
+      fragmentShader: [
+        'uniform float uDim;',
+        LIGHT,
+        'varying float vFront, vG; varying vec3 vN, vP;',
+        'void main(){',
+        '  vec3 alb; float spec;',
+        '  float n = vnoise(vec2(vP.y * 9., vP.x * 6.));',
+        '  if (vG < 0.5) {',
+        '    float dep = clamp(-vP.y / 6., 0., 1.);',
+        '    alb = mix(vec3(0.82, 0.70, 0.50), vec3(0.58, 0.44, 0.29), dep) * (0.9 + 0.2 * n);',
+        '    spec = 0.05;',
+        '  } else {',
+        '    float hh = clamp(vP.y / 7., 0., 1.);',
+        '    alb = mix(vec3(0.30, 0.33, 0.14), vec3(0.16, 0.42, 0.14), smoothstep(0., 0.45, hh)) * (0.9 + 0.2 * n);',
+        '    spec = 0.2;',
+        '  }',
+        '  alb = mix(alb, vec3(0.88, 0.95, 0.68), vFront * 0.7);',
+        '  vec3 col = lit(alb, vN, vP, spec, 0.1);',
+        '  if (vG < 0.5) col *= 0.85;',
+        '  gl_FragColor = vec4(col, uDim);',
+        '}'
+      ].join('\n')
+    });
+    var tubes = new THREE.Mesh(tubeGeo, tubeMat);
+    tubes.frustumCulled = false; tubes.renderOrder = 2;
+    plant.add(tubes);
+
+    /* ----- blade geometry: leaves (kind 0), petals (1), stamens (2) ----- */
+    var Bl = { pos: [], uv: [], anc: [], axis: [], tim: [], close: [], shade: [], idx: [] };
+    function addBlade(anc, az, el, L, W, droop, fold, start, dur, grp, kind, closeAng, shade) {
+      var ce = Math.cos(el);
+      var f = v3(Math.cos(az) * ce, Math.sin(el), Math.sin(az) * ce), s = v3(-Math.sin(az), 0, Math.cos(az));
+      var n = new THREE.Vector3().crossVectors(f, s);
+      var nu = 16, nv = 8, base = Bl.pos.length / 3, iu, iv;
+      var rip = kind === 0 ? 0.14 : kind === 1 ? 0.05 : 0;
+      for (iu = 0; iu <= nu; iu++) {
+        var u = iu / nu, w = Math.pow(Math.sin(Math.PI * Math.pow(Math.max(u, 0.0001), 0.7)), 0.85);
+        for (iv = 0; iv <= nv; iv++) {
+          var v = iv / nv * 2 - 1, lat = v * w * W;
+          var fd = fold * Math.abs(v) * w * W + rip * W * v * v * w * Math.sin(u * 11 + shade * 6.28);
+          Bl.pos.push(
+            anc.x + f.x * u * L + s.x * lat - n.x * fd,
+            anc.y + f.y * u * L + s.y * lat - n.y * fd - droop * u * u * L,
+            anc.z + f.z * u * L + s.z * lat - n.z * fd
+          );
+          Bl.uv.push(u, v);
+          Bl.anc.push(anc.x, anc.y, anc.z);
+          Bl.axis.push(s.x, s.y, s.z);
+          Bl.tim.push(start, Math.max(dur, 0.05), grp, kind);
+          Bl.close.push(closeAng);
+          Bl.shade.push(shade);
+        }
+      }
+      for (iu = 0; iu < nu; iu++) for (iv = 0; iv < nv; iv++) {
+        var a = base + iu * (nv + 1) + iv, b = a + 1, c = a + nv + 1, d = c + 1;
+        Bl.idx.push(a, b, c, b, d, c);
+      }
+    }
+
+    // leaves along the main stem
+    for (var li = 0; li < 8; li++) {
+      var lt = 0.2 + li * 0.1, lp = stemC.getPointAt(lt);
+      var laz = (li % 2 ? Math.PI - 0.15 : 0.15) + rr(-0.5, 0.5);
+      var lel = 0.15 + lt * 0.45 + rr(-0.05, 0.05);
+      var lL = 1.5 + 1.0 * Math.sin(Math.PI * clamp(lt - 0.05, 0, 1));
+      addBlade(lp, laz, lel, lL, lL * 0.27, 0.35 - lt * 0.15, 0.3, li * 0.065, 0.4, 2, 0, 1.3, rng());
+    }
+    // leaves on the side shoots
+    [[shootR, 1], [shootL, -1]].forEach(function (sh, si) {
+      [0.35, 0.6, 0.82].forEach(function (q, qi) {
+        var P = sh[0].getPointAt(q), az = (sh[1] > 0 ? 0.3 : Math.PI - 0.3) + (qi % 2 ? 0.7 : -0.5) * sh[1] * -1 + rr(-0.3, 0.3);
+        var L = 1.05 + 0.35 * Math.sin(Math.PI * q);
+        addBlade(P, az, 0.5 + q * 0.3, L, L * 0.27, 0.25, 0.3, 0.3 + (si * 3 + qi) * 0.07, 0.4, 2, 0, 1.3, rng());
+      });
+    });
+    // grass tufts at the base
+    for (var gi = 0; gi < 14; gi++) {
+      var gx = rr(-2.3, 2.3); if (Math.abs(gx) < 0.3) gx += gx < 0 ? -0.5 : 0.5;
+      var gL = rr(0.55, 1.25), gaz = gx > 0 ? rr(-0.4, 0.6) : Math.PI + rr(-0.6, 0.4);
+      addBlade(v3(gx, -0.02, rr(-0.8, 0.8)), gaz, rr(1.0, 1.35), gL, gL * 0.17, 0.25, 0.2, 0.35 + rng() * 0.4, 0.4, 2, 0, 0.5, rng());
+    }
+
+    // flowers: four rings of petals plus stamens
+    function glowTexture(a0) {
+      var c = document.createElement('canvas'); c.width = c.height = 128;
+      var g = c.getContext('2d'), gr = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+      gr.addColorStop(0, 'rgba(255,255,255,' + a0 + ')'); gr.addColorStop(0.35, 'rgba(255,255,255,' + (a0 * 0.35) + ')'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
+      return new THREE.CanvasTexture(c);
+    }
+    var glowTex = glowTexture(0.9);
+    function addFlower(c, s, bStart) {
+      var layers = [
+        { n: 9, el: 0.38, L: 1.75, W: 0.46, cl: 0.95, dp: 0.14 },
+        { n: 8, el: 0.75, L: 1.5, W: 0.42, cl: 0.9, dp: 0.0 },
+        { n: 7, el: 1.1, L: 1.2, W: 0.36, cl: 0.85, dp: -0.1 },
+        { n: 5, el: 1.35, L: 0.85, W: 0.3, cl: 0.8, dp: -0.18 }
+      ];
+      layers.forEach(function (ly, li) {
+        for (var k = 0; k < ly.n; k++) {
+          var az = k / ly.n * TAU + li * 0.45 + rr(-0.12, 0.12);
+          addBlade(c, az, ly.el + rr(-0.06, 0.06), ly.L * s * rr(0.92, 1.08), ly.W * s, ly.dp, 0.5, bStart + li * 0.08 + k * 0.007, 0.5, 3, 1, ly.cl, rng());
+        }
+      });
+      for (var m = 0; m < 16; m++) {
+        addBlade(c, rr(0, TAU), rr(1.25, 1.5), 0.55 * s * rr(0.8, 1.1), 0.035 * s, 0.0, 0.0, bStart + 0.3 + m * 0.005, 0.4, 3, 2, 0.2, rng());
+      }
+      var sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, color: 0xffe9a8, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, depthTest: false, opacity: 0 }));
+      sp.position.copy(c); sp.position.y += 0.2 * s; sp.scale.set(0.01, 0.01, 1); sp.renderOrder = 5;
+      plant.add(sp);
+      bloomGlows.push({ sp: sp, size: 1.6 * s, start: bStart + 0.25 });
+    }
+    addFlower(v3(0, 7.0, 0), 1.0, 0.0);
+    addFlower(shootR.getPointAt(1), 0.55, 0.32);
+    addFlower(shootL.getPointAt(1), 0.5, 0.4);
+
+    var bladeGeo = new THREE.BufferGeometry();
+    bladeGeo.setAttribute('position', new THREE.Float32BufferAttribute(Bl.pos, 3));
+    bladeGeo.setAttribute('aUV', new THREE.Float32BufferAttribute(Bl.uv, 2));
+    bladeGeo.setAttribute('aAnchor', new THREE.Float32BufferAttribute(Bl.anc, 3));
+    bladeGeo.setAttribute('aAxis', new THREE.Float32BufferAttribute(Bl.axis, 3));
+    bladeGeo.setAttribute('aTim', new THREE.Float32BufferAttribute(Bl.tim, 4));
+    bladeGeo.setAttribute('aClose', new THREE.Float32BufferAttribute(Bl.close, 1));
+    bladeGeo.setAttribute('aShade', new THREE.Float32BufferAttribute(Bl.shade, 1));
+    bladeGeo.setIndex(Bl.idx);
+    bladeGeo.computeVertexNormals();
+    var bladeMat = new THREE.ShaderMaterial({
+      uniforms: U, transparent: true, depthWrite: true, depthTest: true, side: THREE.DoubleSide,
+      vertexShader: [
+        'uniform float uTime, uLeaf, uBloom;',
+        'attribute vec2 aUV; attribute vec3 aAnchor, aAxis; attribute vec4 aTim; attribute float aClose, aShade;',
+        'varying vec2 vUV; varying float vK, vShade, vL; varying vec3 vN, vP;',
+        SWAY,
+        'vec3 rotAxis(vec3 v, vec3 k, float a){ return v * cos(a) + cross(k, v) * sin(a) + k * dot(k, v) * (1. - cos(a)); }',
+        'void main(){',
+        '  float g = aTim.z < 2.5 ? uLeaf : uBloom;',
+        '  float local = clamp((g - aTim.x) / aTim.y, 0., 1.);',
+        '  float sc = smoothstep(0., 0.55, local);',
+        '  float open = 1. - pow(1. - local, 3.);',
+        '  float ang = (1. - open) * aClose;',
+        '  vec3 ax = normalize(aAxis);',
+        '  vec3 d = rotAxis((position - aAnchor) * sc, ax, ang);',
+        '  vec3 nn = rotAxis(normal, ax, ang);',
+        '  vec3 p = sway(aAnchor + d);',
+        '  vUV = aUV; vK = aTim.w; vShade = aShade; vL = local;',
+        '  vP = (modelMatrix * vec4(p, 1.)).xyz; vN = normalize(mat3(modelMatrix) * nn);',
+        '  gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.);',
+        '}'
+      ].join('\n'),
+      fragmentShader: [
+        'uniform float uDim;',
+        LIGHT,
+        'varying vec2 vUV; varying float vK, vShade, vL; varying vec3 vN, vP;',
+        'void main(){',
+        '  float u = vUV.x, v = abs(vUV.y);',
+        '  float n = vnoise(vUV * vec2(5., 7.) + vShade * 20.);',
+        '  vec3 alb; float spec = 0.3, trans = 0.6;',
+        '  if (vK < 0.5) {',
+        '    vec3 dark = vec3(0.06, 0.22, 0.07), mid = vec3(0.13, 0.40, 0.10), tip = vec3(0.26, 0.52, 0.14), yel = vec3(0.36, 0.48, 0.12);',
+        '    alb = mix(dark, mid, smoothstep(0., 0.5, u));',
+        '    alb = mix(alb, tip, smoothstep(0.5, 1., u) * 0.6);',
+        '    alb = mix(alb, yel, vShade * 0.35);',
+        '    alb *= 0.88 + 0.24 * n;',
+        '    float rib = smoothstep(0.07, 0., v);',
+        '    alb = mix(alb, vec3(0.50, 0.62, 0.30), rib * 0.7 * (1. - u * 0.6));',
+        '    float sv = smoothstep(0.90, 1., abs(sin((u * 9. - v * 3.2) * 3.14159))) * (1. - v) * smoothstep(0.08, 0.3, u) * smoothstep(1., 0.7, u);',
+        '    alb = mix(alb, vec3(0.36, 0.52, 0.22), sv * 0.35);',
+        '    alb *= 0.72 + 0.28 * smoothstep(0., 0.22, u);',
+        '    alb = mix(alb, vec3(0.55, 0.75, 0.35), (1. - vL) * 0.5);',
+        '    spec = 0.35; trans = 0.6;',
+        '  } else if (vK < 1.5) {',
+        '    vec3 cream = vec3(0.99, 0.96, 0.90), pink = vec3(0.94, 0.52, 0.66);',
+        '    alb = mix(cream, pink, smoothstep(0.15, 0.95, u) * 0.9);',
+        '    alb = mix(alb, cream, smoothstep(0.6, 1., v) * 0.3);',
+        '    alb *= 0.96 + 0.06 * (0.5 + 0.5 * sin(vUV.y * 28.));',
+        '    alb *= 0.92 + 0.12 * n;',
+        '    spec = 0.2; trans = 0.9;',
+        '  } else {',
+        '    alb = mix(vec3(0.95, 0.72, 0.18), vec3(1.0, 0.88, 0.40), u);',
+        '    spec = 0.1; trans = 0.3;',
+        '  }',
+        '  vec3 col = lit(alb, vN, vP, spec, trans);',
+        '  gl_FragColor = vec4(col, uDim);',
+        '}'
+      ].join('\n')
+    });
+    var blades = new THREE.Mesh(bladeGeo, bladeMat);
+    blades.frustumCulled = false; blades.renderOrder = 3;
+    plant.add(blades);
+
+    /* ----- seed ----- */
+    var seedUniforms = {}; for (var uk in U) seedUniforms[uk] = U[uk]; seedUniforms.uFade = { value: 1 };
+    seedMat = new THREE.ShaderMaterial({
+      uniforms: seedUniforms, transparent: true, depthWrite: true, depthTest: true,
+      vertexShader: 'varying vec3 vN; varying vec3 vP; varying vec3 vL; void main(){ vL = position; vN = normalize(mat3(modelMatrix) * normal); vP = (modelMatrix * vec4(position, 1.)).xyz; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+      fragmentShader: [
+        'uniform float uFade;',
+        LIGHT,
+        'varying vec3 vN; varying vec3 vP; varying vec3 vL;',
+        'void main(){',
+        '  float n = vnoise(vL.xy * 7. + vL.z * 5.);',
+        '  vec3 alb = vec3(0.46, 0.30, 0.15) * (0.85 + 0.3 * n);',
+        '  float seam = smoothstep(0.08, 0., abs(vL.x)) * step(0., vL.z);',
+        '  alb = mix(alb, vec3(0.22, 0.13, 0.06), seam * 0.8);',
+        '  alb = mix(alb, vec3(0.62, 0.45, 0.26), smoothstep(0.55, 1., vL.y) * 0.4);',
+        '  gl_FragColor = vec4(lit(alb, vN, vP, 0.5, 0.0), uFade);',
+        '}'
+      ].join('\n')
+    });
+    seed = new THREE.Mesh(new THREE.SphereGeometry(1, 28, 20), seedMat);
+    seed.scale.set(0.2, 0.32, 0.2); seed.renderOrder = 4; seed.frustumCulled = false;
+    scene.add(seed);
+    seedHalo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, color: 0xffd78a, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, depthTest: false, opacity: 0.3 }));
+    seedHalo.scale.set(1.7, 1.7, 1); seedHalo.renderOrder = 4;
+    scene.add(seedHalo);
+
+    /* ----- ambient sun / moon glow ----- */
+    bgGlow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, color: 0xfff0b8, blending: THREE.NormalBlending, transparent: true, depthWrite: false, depthTest: false, opacity: 0 }));
+    bgGlow.position.set(-4, 7, -3); bgGlow.scale.set(24, 24, 1); bgGlow.renderOrder = -1;
+    scene.add(bgGlow);
+
+    /* ----- soil cross-section ----- */
+    soil = new THREE.Mesh(new THREE.PlaneGeometry(140, 14), new THREE.ShaderMaterial({
+      uniforms: U, transparent: true, depthWrite: false, depthTest: false,
+      vertexShader: 'varying vec2 vW; void main(){ vec4 w = modelMatrix * vec4(position, 1.); vW = w.xy; gl_Position = projectionMatrix * viewMatrix * w; }',
+      fragmentShader: [
+        'uniform float uImpact, uDim, uTheme;',
+        'varying vec2 vW;',
+        'float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }',
+        'float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);',
+        '  return mix(mix(h(i), h(i + vec2(1., 0.)), f.x), mix(h(i + vec2(0., 1.)), h(i + vec2(1., 1.)), f.x), f.y); }',
+        'float fbm(vec2 p){ float a = 0.5, s = 0.; for (int i = 0; i < 4; i++) { s += a * vn(p); p *= 2.03; a *= 0.5; } return s; }',
+        'void main(){',
+        '  float d = clamp(-vW.y / 12., 0., 1.);',
+        '  float n = fbm(vW * 1.6), n2 = fbm(vW * 5. + 7.);',
+        '  vec3 c = mix(vec3(0.30, 0.20, 0.12), vec3(0.16, 0.11, 0.08), smoothstep(0., 0.7, d));',
+        '  c *= 0.75 + 0.5 * n;',
+        '  c *= 0.9 + 0.2 * n2;',
+        '  c *= 0.95 + 0.05 * sin(vW.y * 3. + n * 3.);',
+        '  float gr = step(0.985, h(floor(vW * 34.)));',
+        '  c = mix(c, vec3(0.62, 0.50, 0.36), gr * 0.6);',
+        '  vec2 pc = floor(vW * 1.2); vec2 pf = fract(vW * 1.2) - 0.5 + (vec2(h(pc + 1.), h(pc + 2.)) - 0.5) * 0.4;',
+        '  float pr = 0.12 + 0.1 * h(pc + 3.);',
+        '  float peb = smoothstep(pr, pr - 0.03, length(pf)) * step(0.82, h(pc));',
+        '  c = mix(c, vec3(0.42, 0.38, 0.34) * (0.8 + 0.4 * h(pc + 5.)), peb);',
+        '  c += vec3(0.20, 0.14, 0.08) * exp(-abs(vW.y) * 5.) * 0.16;',
+        '  c += vec3(0.55, 0.42, 0.28) * uImpact * exp(-abs(vW.y) * 5.) * exp(-abs(vW.x) * 0.9) * 0.6;',
+        '  c = mix(c, c * vec3(0.8, 0.95, 0.9) * 0.4, uTheme);',
+        '  float a = smoothstep(0.0, 0.12, d) * (1. - smoothstep(0.76, 1., d)) * mix(0.55, 1., uDim);',
+        '  gl_FragColor = vec4(c, a);',
+        '}'
+      ].join('\n')
+    }));
+    soil.position.set(0, -7, -1); soil.renderOrder = 0; soil.frustumCulled = false;
+    scene.add(soil);
+  } else {
+    canvas.style.display = 'none';
+  }
+
+  /* ---------- scroll state ---------- */
+  var storyTop = 0, servicesTop = 0, aspect = 1;
+  function measure() {
+    var sy = window.scrollY;
+    storyTop = document.getElementById('story').getBoundingClientRect().top + sy;
+    servicesTop = document.getElementById('services').getBoundingClientRect().top + sy;
+  }
+  function resize() {
+    var w = window.innerWidth, h = window.innerHeight;
+    aspect = w / h;
+    if (renderer) {
+      renderer.setSize(w, h, false); camera.aspect = aspect; camera.updateProjectionMatrix();
+      var c0 = camAt(0), cz0 = Math.max(c0[1], 3.6 / (0.5206 * aspect)), hh = cz0 * 0.5206;
+      seedY0 = c0[0] + hh - 0.17 * 2 * hh;
+    }
+    measure();
+  }
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(resize, 120); });
+  window.addEventListener('load', measure);
+  resize();
+
+  var mx = 0, tmx = 0;
+  window.addEventListener('pointermove', function (e) {
+    if (e.pointerType === 'touch' || reduce) return;
+    tmx = (e.clientX / window.innerWidth) * 2 - 1;
+  }, { passive: true });
+
+  var xs = window.scrollY / window.innerHeight, camX = 0, last = performance.now(), t = 0, frameN = 0;
+  var lastActive = -1, capCache = [];
+
+  function frame(now) {
+    var dt = Math.min((now - last) / 1000, 0.05); last = now;
+    t += dt * (reduce ? 0.2 : 1);
+    frameN++;
+    if (frameN % 30 === 0) syncTheme();
+    themeNow += (themeTarget - themeNow) * (1 - Math.exp(-dt * 4));
+    var th = themeNow;
+
+    var vh = window.innerHeight, x = window.scrollY / vh;
+    xs += (x - xs) * (1 - Math.exp(-dt * 9));
+
+    /* captions, hero and stage indicator */
+    for (var ci = 0; ci < caps.length; ci++) {
+      var a = parseFloat(caps[ci].dataset.a), b = parseFloat(caps[ci].dataset.b);
+      var o = clamp(Math.min((xs - a) / 0.28, (b - xs) / 0.28), 0, 1);
+      var ov = Math.round(o * 100) / 100;
+      if (capCache[ci] !== ov) {
+        capCache[ci] = ov;
+        caps[ci].style.opacity = ov;
+        caps[ci].style.transform = 'translateY(' + ((1 - ov) * 14).toFixed(1) + 'px)';
+      }
+    }
+    heroInner.style.opacity = (1 - seg(xs, 0.1, 0.7)).toFixed(2);
+    var po = (seg(xs, 0.3, 0.7) * (1 - seg(xs, 2.85, 3.12))).toFixed(2);
+    if (prog.style.opacity !== po) prog.style.opacity = po;
+    var active = xs < 0.78 ? 0 : xs < 1.36 ? 1 : xs < 1.86 ? 2 : xs < 2.36 ? 3 : 4;
+    if (active !== lastActive) {
+      lastActive = active;
+      progItems.forEach(function (li, i) { li.classList.toggle('on', i === active); });
+    }
+
+    if (renderer) {
+      /* growth */
+      U.uTime.value = t;
+      U.uTheme.value = th;
+      U.uRoot.value = sstep(seg(xs, 0.78, 1.55));
+      U.uStem.value = sstep(seg(xs, 1.28, 2.05));
+      U.uLeaf.value = sstep(seg(xs, 1.78, 2.58));
+      U.uBloom.value = sstep(seg(xs, 2.38, 2.98));
+
+      /* light: morning sun to moonlight */
+      U.uLDir.value.set(lerp(-0.45, 0.45, th), lerp(0.75, 0.8, th), lerp(0.5, 0.4, th)).normalize();
+      U.uLCol.value.set(lerp(0.80, 0.42, th), lerp(0.72, 0.60, th), lerp(0.55, 0.88, th));
+      U.uAmb.value.set(lerp(0.42, 0.17, th), lerp(0.50, 0.26, th), lerp(0.46, 0.24, th));
+      U.uRimC.value.set(lerp(0.03, 0.10, th), lerp(0.05, 0.26, th), lerp(0.03, 0.22, th));
+      cTmp.copy(cLight).lerp(cDark, th); renderer.setClearColor(cTmp, 1);
+
+      /* seed drop */
+      var s = seg(xs, 0.05, 0.95);
+      var sy = seedY0 + (-0.22 - seedY0) * s * s;
+      if (s <= 0) sy += Math.sin(t * 1.4) * 0.08;
+      var k = clamp((xs - 0.95) / 0.2, 0, 1);
+      var seedFade = 1 - seg(xs, 1.38, 1.8);
+      var shrink = 1 - 0.7 * U.uRoot.value;
+      seed.position.set(0, sy, 0);
+      seed.rotation.set(0, t * 0.8 + s * 6, 0.45 - s * 0.3);
+      seed.scale.set(0.2 * shrink, 0.32 * shrink * (1 - 0.15 * Math.sin(Math.PI * k) * (s >= 0.99 ? 1 : 0)), 0.2 * shrink);
+      seedMat.uniforms.uFade.value = seedFade;
+      seedHalo.position.set(0, sy, 0.1);
+      seedHalo.material.opacity = (0.15 + 0.2 * th + 0.05 * Math.sin(t * 2)) * seedFade;
+      seedHalo.scale.setScalar(1.7 * shrink);
+      U.uImpact.value = (s >= 0.99 && xs < 1.4) ? Math.max(0, 1 - (xs - 0.9) / 0.5) : 0;
+
+      /* camera */
+      var ca = camAt(xs);
+      var cz = Math.max(ca[1], 3.6 / (0.5206 * aspect));
+      var desktop = aspect > 1.1;
+      var section = (window.scrollY + vh * 0.6 < storyTop) ? 0 : (window.scrollY + vh * 0.5 < servicesTop ? 1 : 2);
+      var halfW = cz * 0.5206 * aspect;
+      var camXT = (desktop && section === 1) ? -halfW * 0.42 : 0;
+      camX += (camXT - camX) * (1 - Math.exp(-dt * 3));
+      camera.position.set(camX, ca[0], cz);
+      U.uCam.value.copy(camera.position);
+      var dimT = section === 0 ? 1 : section === 1 ? (desktop ? 0.92 : 0.55) : (desktop ? 0.5 : 0.45);
+      U.uDim.value += (dimT - U.uDim.value) * (1 - Math.exp(-dt * 3));
+
+      mx += (tmx - mx) * (1 - Math.exp(-dt * 3));
+      plant.rotation.y = mx * 0.12;
+
+      /* sun / moon glow and flower glow */
+      bgGlow.material.blending = th > 0.5 ? THREE.AdditiveBlending : THREE.NormalBlending;
+      bgGlow.material.color.setRGB(lerp(1.0, 0.43, th), lerp(0.94, 0.91, th), lerp(0.72, 0.72, th));
+      bgGlow.position.set(lerp(-4, 4, th), lerp(7, 6, th), -3);
+      bgGlow.material.opacity = lerp(0.5, 0.05 + 0.18 * U.uBloom.value, th) * (0.7 + 0.3 * U.uDim.value);
+      for (var gi = 0; gi < bloomGlows.length; gi++) {
+        var bg = bloomGlows[gi], gl = sstep((U.uBloom.value - bg.start) / 0.5);
+        bg.sp.scale.set(bg.size * gl + 0.001, bg.size * gl + 0.001, 1);
+        bg.sp.material.opacity = lerp(0.18, 0.5, th) * gl * U.uDim.value;
+      }
+      renderer.render(scene, camera);
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+
+</body></html>
